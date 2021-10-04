@@ -3,12 +3,15 @@
 Acronimo Contexto de la Rama
 
 FT == Feature
+
 BG == Bug
+
 RF == Refactor
 
 Numero de Iteracion = I[numero]
 
 Numero de Card en Trello = [numero]
+
 
 ***
 
