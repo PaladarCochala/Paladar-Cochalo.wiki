@@ -16,4 +16,4 @@ Numero de Card en Trello = [numero]
 
 [Numero de Iteracion]-[Numero de Card en Trello]-[Acronimo Contexto de la Rama]-[Breve descripcion en 2 o 3 palabras en 'camelCase']
 
-                                                    `**I1-1-FT-añadirPaginaHome**`
+                                                    `I1-1-FT-añadirPaginaHome`
