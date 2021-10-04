@@ -2,7 +2,7 @@
 ## **Nombracion de ramas o branchs dentro del repositorio**
 Acronimo Contexto de la Rama
 
-``FT == Feature``
+`FT == Feature`
 
 BG == Bug
 
