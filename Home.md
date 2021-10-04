@@ -3,8 +3,8 @@
 Acronimo Contexto de la Rama
 
 FT == Feature
-
-BG == BugRF == Refactor
+BG == Bug
+RF == Refactor
 
 Numero de Iteracion = I[numero]
 
